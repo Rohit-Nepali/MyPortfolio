@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" aria-label="Taskora three-stage workflow illustration: Tasks, Reflection prompt, and Habit Insights">
+          <!-- Stage 1: Tasks -->
+          <g id="taskora-tasks">
+            <text x="8" y="26" font-family="Inter, sans-serif" font-size="8" letter-spacing="1" fill="#777064">TASKS</text>
+            <rect x="8" y="36" width="84" height="28" fill="#F0E5D5" fill-opacity="0.78" stroke="#51483F" stroke-width="1"></rect>
+            <line x1="16" y1="47" x2="64" y2="47" stroke="#514832" stroke-width="1.2"></line>
+            <circle cx="80" cy="50" r="2.2" fill="#555B50"></circle>
+
+            <rect x="14" y="72" width="90" height="32" fill="#F0E5D5" fill-opacity="0.88" stroke="#383832" stroke-width="1.15"></rect>
+            <line x1="22" y1="83" x2="74" y2="83" stroke="#383832" stroke-width="1.2"></line>
+            <text x="22" y="96" font-family="Inter, sans-serif" font-size="7" fill="#51483F">DUE 18:00 · MISSED</text>
+            <circle cx="94" cy="83" r="2.5" fill="none" stroke="#383832" stroke-width="1.1"></circle>
+
+            <rect x="8" y="112" width="84" height="26" fill="#F0E5D5" fill-opacity="0.65" stroke="#A89B88" stroke-width="0.95"></rect>
+            <line x1="16" y1="125" x2="58" y2="125" stroke="#777064" stroke-width="1"></line>
+          </g>
+
+          <path d="M 108 88 Q 124 78 140 88" fill="none" stroke="#51483F" stroke-width="1" stroke-dasharray="3 4"></path>
+
+          <!-- Stage 2: Reflection -->
+          <g id="taskora-reflection">
+            <text x="144" y="42" font-family="Inter, sans-serif" font-size="8" letter-spacing="1" fill="#777064">REFLECTION</text>
+            <path d="M 142 54 L 250 54 L 250 106 L 178 106 L 164 118 L 164 106 L 142 106 Z" fill="#F0E5D5" fill-opacity="0.85" stroke="#383832" stroke-width="1.1" stroke-linejoin="round"></path>
+            <text x="152" y="75" font-family="Cormorant, serif" font-size="12" font-style="italic" fill="#383832">“What slowed this</text>
+            <text x="152" y="91" font-family="Cormorant, serif" font-size="12" font-style="italic" fill="#383832">evening’s focus?”</text>
+            <line x1="152" y1="132" x2="232" y2="132" stroke="#555B50" stroke-width="1.3"></line>
+            <line x1="152" y1="142" x2="206" y2="142" stroke="#A89B88" stroke-width="1"></line>
+          </g>
+
+          <path d="M 254 84 Q 270 74 286 84" fill="none" stroke="#51483F" stroke-width="1" stroke-dasharray="3 4"></path>
+
+          <!-- Stage 3: Insights -->
+          <g id="taskora-insights">
+            <text x="290" y="38" font-family="Inter, sans-serif" font-size="8" letter-spacing="1" fill="#777064">INSIGHTS</text>
+            <path d="M 288 128 L 304 108 L 324 114 L 346 74 L 368 82 L 368 136 L 288 136 Z" fill="#555B50" opacity="0.14"></path>
+            <path d="M 288 128 Q 304 106 324 114 T 348 72 T 368 82" fill="none" stroke="#383832" stroke-width="1.3" stroke-linecap="round"></path>
+            <circle cx="348" cy="72" r="2.5" fill="#555B50"></circle>
+            <line x1="288" y1="136" x2="370" y2="136" stroke="#51483F" stroke-width="0.9" opacity="0.6"></line>
+            <rect x="294" y="146" width="7" height="12" fill="#A89B88" opacity="0.55"></rect>
+            <rect x="308" y="142" width="7" height="16" fill="#555B50" opacity="0.7"></rect>
+            <rect x="322" y="148" width="7" height="10" fill="#A89B88" opacity="0.55"></rect>
+            <rect x="336" y="138" width="7" height="20" fill="#383832" opacity="0.75"></rect>
+            <rect x="350" y="144" width="7" height="14" fill="#555B50" opacity="0.65"></rect>
+          </g>
+        </svg>

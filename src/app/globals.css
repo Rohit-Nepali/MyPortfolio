@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  height: 100%;
+  overflow: hidden;
+  scroll-behavior: auto;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #EADCC9;
+  color: #383832;
+}
+
+.cinematic-shell {
+  --cinematic-frame-height: 36px;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  width: 100%;
+  height: 100dvh;
+  flex-direction: column;
+  overflow: hidden;
+  background: #211F1B;
+}
+
+.cinematic-shell__frame {
+  flex: 0 0 auto;
+  height: var(--cinematic-frame-height);
+  background: #211F1B;
+  transition: height 3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cinematic-shell[data-opening='true'] .cinematic-shell__frame {
+  height: 0;
+}
+
+.cinematic-shell__viewport {
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.cinematic-shell__viewport:focus-visible {
+  outline: 2px solid #2F6F68;
+  outline-offset: -2px;
+}
+
+.cinematic-shell__viewport::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html.ink-cursor-active,
+html.ink-cursor-active * {
+  cursor: none !important;
+}
+
+html.ink-cursor-native,
+html.ink-cursor-native * {
+  cursor: revert !important;
+}
+
+.ink-cursor-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.vertical-inscription {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+.journey-svg-resources {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.journey-nav {
+  min-width: 0;
+}
+
+.journey-header-anchor {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 0;
+}
+
+.journey-header {
+  transition: transform 280ms ease-out, opacity 220ms ease-out, visibility 0s linear;
+}
+
+.journey-header.is-hidden {
+  transform: translateY(-110%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 280ms ease-out, opacity 220ms ease-out, visibility 0s linear 280ms;
+}
+
+.journey-header.is-hidden * {
+  pointer-events: none;
+}
+
+.journey-nav .nav-milestone span {
+  transition: color 280ms ease-out, letter-spacing 280ms ease-out, opacity 280ms ease-out;
+}
+
+.journey-nav .nav-milestone:hover span {
+  letter-spacing: 1.65px;
+}
+
+.journey-nav .nav-milestone.is-active {
+  color: #2F6F68;
+}
+
+.journey-nav .nav-milestone.is-active span {
+  opacity: 1;
+}
+
+.journey-nav .nav-milestone:not(.is-active) span {
+  opacity: 0.72;
+}
+
+.desktop-trail-guide {
+  display: initial;
+}
+
+.desktop-trail-footsteps {
+  display: initial;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .journey-header,
+  .journey-header.is-hidden {
+    transition: none;
+  }
+
+  .cinematic-shell__frame {
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .desktop-trail-guide,
+  .desktop-trail-footsteps {
+    display: none;
+  }
+
+  .journey-header {
+    gap: 12px;
+    padding: 14px 16px 10px;
+  }
+
+  .journey-svg-resources {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.journey-nav {
+    flex: 1;
+    gap: 16px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    padding: 6px 4px 6px 0;
+    scrollbar-width: none;
+  }
+
+  .journey-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .journey-nav .nav-milestone {
+    flex: none;
+  }
+
+  .journey-nav .nav-milestone span {
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .journey-header {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .journey-svg-resources {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.journey-nav {
+    gap: 20px;
+  }
+}
+

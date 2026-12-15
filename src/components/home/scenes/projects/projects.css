@@ -1,0 +1,18 @@
+.journey-scene--projects {
+  min-height: 1250px;
+  padding-left: var(--scene-page-gutter, 6vw);
+  padding-right: var(--scene-page-gutter, 6vw);
+}
+
+@media (max-width: 767px) {
+  .journey-scene--projects { min-height: 1250px; padding: 0 20px; }
+  .journey-scene--projects > div:first-of-type { gap: 12px; }
+  .journey-scene--projects > div:last-of-type { gap: 56px; }
+  .journey-scene--projects [data-design-text-token="display-lg"] { font-size: 28px; line-height: 36px; }
+  .journey-scene--projects .project-card { gap: 20px; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .journey-scene--projects { padding-left: 32px; padding-right: 32px; }
+  .journey-scene--projects > div:last-of-type { gap: 64px; }
+}

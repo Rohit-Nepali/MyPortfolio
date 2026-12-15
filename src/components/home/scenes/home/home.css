@@ -1,0 +1,22 @@
+.journey-scene--home {
+  min-height: 950px;
+  gap: var(--home-gap, 48px);
+  padding: 128px var(--scene-page-gutter, 6vw) 80px;
+}
+
+@media (max-width: 767px) {
+  .journey-scene--home {
+    min-height: 760px;
+    gap: 12px;
+    padding: 104px 20px 48px;
+  }
+
+  .journey-scene--home > div:first-of-type { gap: 10px; }
+  .journey-scene--home > div:last-of-type { max-width: 300px; padding-top: 4px; }
+  .journey-scene--home [data-design-text-token="body-lg"] { font-size: 16px; line-height: 24px; }
+  .journey-scene--home [data-design-text-token="display-lg"] { font-size: 28px; line-height: 36px; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .journey-scene--home { padding-left: 32px; padding-right: 32px; }
+}

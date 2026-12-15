@@ -1,5 +1,5 @@
 .journey-scene--projects {
-  min-height: 1250px;
+  min-height: 1200px;
   padding-left: var(--scene-page-gutter, 6vw);
   padding-right: var(--scene-page-gutter, 6vw);
 }
